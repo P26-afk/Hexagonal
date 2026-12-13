@@ -11,7 +11,7 @@ Aplicación de consola desarrollada en Python aplicando el patrón de Puertos y 
 ## Ejecución
 1. Clonar el repositorio y entrar a la carpeta:
    ```bash
-   git clone <url-del-repositorio>
+   git clone <[url-del-repositorio](https://github.com/P26-afk/Hexagonal)>
    cd Hexagonal
    ```
 2. Ejecutar la aplicación:
